@@ -1,6 +1,12 @@
 # StreamWrapped
 
-StreamWrapped is a privacy-first dashboard for collecting and exploring a user's streaming watch history across platforms.
+StreamWrapped is a privacy-first dashboard for collecting and exploring a user's streaming watch history across platforms. The app is in Polish.
+
+**Live prototype:** https://margib.github.io/StreamWrapped/
+
+![StreamWrapped report with sample data](docs/screenshot.png)
+
+*Raport z historii oglądania: wczytuje plik CSV z Netfliksa i przetwarza go lokalnie w przeglądarce.*
 
 The first version is a static prototype that shows the core product direction:
 
@@ -66,7 +72,7 @@ The Netflix analytics view keeps large histories manageable with:
 - Player / TVN
 - Polsat Box Go
 
-## Run The Prototype
+## Run Locally
 
 Open `index.html` in a browser, or run a local server:
 
@@ -82,9 +88,7 @@ The repository is configured for GitHub Pages through `.github/workflows/pages.y
 
 Every push to `main` publishes the static site automatically. The workflow can also be started manually from the GitHub Actions tab.
 
-After the GitHub repository exists, set Pages source to **GitHub Actions** in repository settings if GitHub does not enable it automatically after the first successful deployment.
-
-## Next Build Steps
+## Roadmap
 
 1. Add a normalized watch-history schema.
 2. Build import adapters for downloadable platform files.
